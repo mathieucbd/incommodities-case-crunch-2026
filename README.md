@@ -24,9 +24,9 @@ HBC:          hourly bias correction (24 values per market)
 ```
 
 **Key innovation — double seasonal calibration:**
-- Holdout SPRING (train →Jan'24, val Feb–Jun'24) → spring weights
-- Holdout WINTER (train →Jan'24, val Jul–Nov'23) → winter weights
-- Final prediction = average of both ensembles → **−2.74 RMSE vs baseline**
+- Holdout SPRING (train Jul'22–Jan'24, val Feb–Jun'24) → spring weights
+- Holdout WINTER (train Jul'22–Jun'23, val Jul'23–Jan'24) → winter weights
+- Base models retrained on all training data; final prediction uses the average of the spring and winter regime weights and hourly bias corrections → **−2.74 RMSE vs baseline**
 
 ---
 
