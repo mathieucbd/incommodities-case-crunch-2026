@@ -60,7 +60,7 @@ The training scripts read two feature lists, both committed in `outputs/`:
 ## Reproduce
 
 ```bash
-# Full pipeline — double calibration (winning submission)
+# Full pipeline — double calibration (final submission)
 python scripts/train_v4_dual_holdout.py
 
 # Finals inference (pre-trained models + new test data)
@@ -119,7 +119,7 @@ python scripts/infer_live_finals.py
 └── outputs/                           — gitignored except required files
     ├── feature_selection_v5_fr.json   — required by pipeline
     ├── uk_feature_research.json       — required by pipeline
-    └── submission_attack_averaged.csv — winning submission
+    └── submission_attack_averaged.csv — final submission
 ```
 
 ---
