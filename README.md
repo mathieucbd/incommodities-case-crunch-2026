@@ -89,7 +89,7 @@ python scripts/infer_live_finals.py
 │   ├── train_v1_baseline.py              — baseline: 5 models, regime weights, HBC
 │   ├── train_v2_stacking_residual.py     — + Residual Stacking (SR)
 │   ├── train_v3_stl_target.py            — + STL target FR
-│   ├── train_v4_dual_holdout.py          — WINNING: double seasonal calibration
+│   ├── train_v4_dual_holdout.py          — final submission: double seasonal calibration
 │   ├── train_v4_dual_holdout_postcomp.py — full-data variant (post-competition)
 │   ├── infer_live_finals.py              — finals inference (pretrained models)
 │   └── eval_submissions.py               — compute RMSE on saved submissions
